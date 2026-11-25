@@ -25389,6 +25389,184 @@
             },
             "spec_version_dates_by_tag": {}
         },
+        "whale": {
+            "default_room_version_dates_by_commit": {
+                "10": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
+            "default_room_version_dates_by_tag": {},
+            "forked_date": null,
+            "forked_from": null,
+            "initial_commit_date": "2026-08-07T21:44:59+08:00",
+            "initial_release_date": null,
+            "lag_after_commit_by_commit": {},
+            "lag_after_commit_by_tag": {},
+            "lag_after_release_by_commit": {},
+            "lag_after_release_by_tag": {},
+            "lag_all_by_commit": {
+                "r0.6.1": 2263,
+                "v1.1": 1731,
+                "v1.2": 1646,
+                "v1.3": 1465,
+                "v1.4": 1402,
+                "v1.5": 1358,
+                "v1.6": 1269
+            },
+            "lag_all_by_tag": {},
+            "last_commit": "f721c0f365cafd0ee080674839aea2127df09a0a",
+            "last_commit_date": "2026-08-08T11:10:01+08:00",
+            "maturity": "alpha",
+            "merged_back": false,
+            "project_data_hash": "e62f88f21ee9f2d4c38e9f829f17ca33",
+            "room_version_dates_by_commit": {
+                "1": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "10": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "2": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "3": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "4": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "5": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "6": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "7": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "8": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "9": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
+            "room_version_dates_by_tag": {},
+            "spec_version_dates_by_commit": {
+                "r0.6.1": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.1": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.2": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.3": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.4": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.5": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.6": [
+                    [
+                        "9a999bf419468c82737195158f51cf7d47a305f8",
+                        "2026-08-07T21:44:59+08:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
+            "spec_version_dates_by_tag": {}
+        },
         "worrywart": {
             "default_room_version_dates_by_commit": {},
             "default_room_version_dates_by_tag": {},
