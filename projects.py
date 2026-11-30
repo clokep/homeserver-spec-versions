@@ -745,21 +745,15 @@ ADDITIONAL_PROJECTS = [
         room=None,
         branch="develop",
         # These are equivalent to SynapseFinder with a different base path.
-        spec_version_finders=[
-            SpecVersionFinder(paths=["textrp_briij/rest/client/versions.py"])
-        ],
-        room_version_finders=[
-            PatternFinder(
-                paths=["textrp_briij/api/room_versions.py"],
-                pattern=r"RoomVersions.V(\d+)",
-            ),
-        ],
-        default_room_version_finders=[
-            PatternFinder(
-                paths=["textrp_briij/config/server.py"],
-                pattern=r'DEFAULT_ROOM_VERSION = "(\d+)',
-            ),
-        ],
+        spec_version_finders=SynapseLegacyFinders.get_spec_version_finders(
+            "textrp_briij"
+        ),
+        room_version_finders=SynapseLegacyFinders.get_room_version_finders(
+            "textrp_briij"
+        ),
+        default_room_version_finders=SynapseLegacyFinders.get_default_room_version_finders(
+            "textrp_briij"
+        ),
         commits=CommitInfo(
             earliest_commit="943e0c140004116f81f2075f410183c0f2705c0b",
             earliest_tag=None,
@@ -1053,21 +1047,11 @@ ADDITIONAL_PROJECTS = [
         repository="https://github.com/sudhantechie/earendel",
         room=None,
         branch="main",
-        spec_version_finders=[
-            SpecVersionFinder(paths=["rust/src/handlers/versions.rs"])
-        ],
-        room_version_finders=[
-            PatternFinder(
-                paths=["rust/src/room_versions.rs"],
-                pattern=r"ROOM_VERSION_V(\d+)|const V(\d+): RoomVersion",
-            ),
-        ],
-        default_room_version_finders=[
-            PatternFinder(
-                paths=["earendel/config/server.py"],
-                pattern=r'DEFAULT_ROOM_VERSION = "(\d+)"',
-            ),
-        ],
+        spec_version_finders=SynapseFinders.spec_version_finders,
+        room_version_finders=SynapseFinders.room_version_finders,
+        default_room_version_finders=SynapseLegacyFinders.get_default_room_version_finders(
+            "earendel"
+        ),
         commits=None,
         forked_from=ForkInfo(
             # Last matching commit was ac771446a61b2fbf1944d747e8dc944f8421b451 (minus renames).
@@ -2280,21 +2264,11 @@ ADDITIONAL_PROJECTS = [
         room=None,
         branch="main",
         # These are equivalent to SynapseLegacyFinder with a different base path.
-        spec_version_finders=[
-            SpecVersionFinder(paths=["relapse/rest/client/versions.py"])
-        ],
-        room_version_finders=[
-            PatternFinder(
-                paths=["relapse/api/room_versions.py"],
-                pattern=r"RoomVersions.V(\d+)",
-            ),
-        ],
-        default_room_version_finders=[
-            PatternFinder(
-                paths=["relapse/config/server.py"],
-                pattern=r'DEFAULT_ROOM_VERSION = "(\d+)',
-            ),
-        ],
+        spec_version_finders=SynapseLegacyFinders.get_spec_version_finders("relapse"),
+        room_version_finders=SynapseLegacyFinders.get_room_version_finders("relapse"),
+        default_room_version_finders=SynapseLegacyFinders.get_default_room_version_finders(
+            "relapse"
+        ),
         commits=CommitInfo(
             earliest_commit="fbd498c65cb0a0a82de4e63588d2c91c54bf24ee",
             earliest_tag=None,

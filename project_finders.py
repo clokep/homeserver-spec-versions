@@ -187,25 +187,40 @@ class ZendriteFinders(DendriteFinders):
 class SynapseLegacyFinders(Finders):
     """Base finders for Synapse legacy-based projects."""
 
-    spec_version_finders = [  # noqa: RUF012
-        SpecVersionFinder(paths=["synapse/rest/client/versions.py"])
-    ]
-    room_version_finders = [  # noqa: RUF012
-        PatternFinder(
-            paths=["synapse/api/constants.py", "synapse/api/room_versions.py"],
-            pattern=r"RoomVersions.V(\d+)",
-        ),
-    ]
-    default_room_version_finders = [  # noqa: RUF012
-        PatternFinder(
-            paths=[
-                "synapse/api/constants.py",
-                "synapse/api/room_versions.py",
-                "synapse/config/server.py",
-            ],
-            pattern=r'(?:DEFAULT_ROOM_VERSION = RoomVersions.V|DEFAULT_ROOM_VERSION = "|"default_room_version", ")(\d+)',
-        ),
-    ]
+    @staticmethod
+    def get_spec_version_finders(base_path: str) -> PatternFinderType | None:
+        return [SpecVersionFinder(paths=[f"{base_path}/rest/client/versions.py"])]
+
+    spec_version_finders = get_spec_version_finders("synapse")
+
+    @staticmethod
+    def get_room_version_finders(base_path: str) -> PatternFinderType | None:
+        return [
+            PatternFinder(
+                paths=[
+                    f"{base_path}/api/constants.py",
+                    f"{base_path}/api/room_versions.py",
+                ],
+                pattern=r"RoomVersions.V(\d+)",
+            ),
+        ]
+
+    room_version_finders = get_room_version_finders("synapse")
+
+    @staticmethod
+    def get_default_room_version_finders(base_path: str) -> PatternFinderType | None:
+        return [
+            PatternFinder(
+                paths=[
+                    f"{base_path}/api/constants.py",
+                    f"{base_path}/api/room_versions.py",
+                    f"{base_path}/config/server.py",
+                ],
+                pattern=r'(?:DEFAULT_ROOM_VERSION = RoomVersions.V|DEFAULT_ROOM_VERSION = "|"default_room_version", ")(\d+)',
+            ),
+        ]
+
+    default_room_version_finders = get_default_room_version_finders("synapse")
 
 
 class SynapseFinders(SynapseLegacyFinders):
