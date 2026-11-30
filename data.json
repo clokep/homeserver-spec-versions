@@ -9034,6 +9034,211 @@
             },
             "spec_version_dates_by_tag": {}
         },
+        "hearth": {
+            "default_room_version_dates_by_commit": {},
+            "default_room_version_dates_by_tag": {},
+            "forked_date": null,
+            "forked_from": null,
+            "initial_commit_date": "2026-03-28T16:03:47+00:00",
+            "initial_release_date": null,
+            "lag_after_commit_by_commit": {},
+            "lag_after_commit_by_tag": {},
+            "lag_after_release_by_commit": {},
+            "lag_after_release_by_tag": {},
+            "lag_all_by_commit": {
+                "r0.0.1": 3756,
+                "r0.1.0": 3637,
+                "r0.2.0": 3571,
+                "r0.3.0": 3070,
+                "r0.4.0": 2793,
+                "r0.5.0": 2509,
+                "r0.6.0": 2360,
+                "r0.6.1": 2158,
+                "v1.1": 1627,
+                "v1.10": 763,
+                "v1.11": 673,
+                "v1.12": 564,
+                "v1.2": 1542,
+                "v1.3": 1361,
+                "v1.4": 1298,
+                "v1.5": 1254,
+                "v1.6": 1165,
+                "v1.7": 1065,
+                "v1.8": 975,
+                "v1.9": 877
+            },
+            "lag_all_by_tag": {},
+            "last_commit": "0c5fb6b34642ce6f03d1cacf141f443755dde57d",
+            "last_commit_date": "2026-06-03T10:27:46-05:00",
+            "maturity": "alpha",
+            "merged_back": false,
+            "project_data_hash": "3106a2bf8019d8d60f70a90e786a2b9f",
+            "room_version_dates_by_commit": {},
+            "room_version_dates_by_tag": {},
+            "spec_version_dates_by_commit": {
+                "r0.0.1": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.1.0": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.2.0": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.3.0": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.4.0": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.5.0": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.6.0": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.6.1": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.1": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.10": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.11": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.12": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.2": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.3": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.4": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.5": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.6": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.7": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.8": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.9": [
+                    [
+                        "a0a3ad6a1150bd834512bb853395fefa530c94a7",
+                        "2026-04-24T22:09:06-05:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
+            "spec_version_dates_by_tag": {}
+        },
         "hg": {
             "default_room_version_dates_by_commit": {
                 "8": [

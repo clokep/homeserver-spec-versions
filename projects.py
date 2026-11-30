@@ -1263,8 +1263,8 @@ ADDITIONAL_PROJECTS = [
         forked_from=None,
         process_updates=True,
     ),
-    # Note that ejabberd doesn't implement the Client-Server API, thus it doesn't declare
-    # itself compatible with any particular versions.
+    # RocketChat ejabberd doesn't implement the Client-Server API, thus it doesn't declare itself
+    # compatible with any particular versions.
     ProjectMetadata(
         name="ejabberd",
         description="Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)",
@@ -1351,6 +1351,27 @@ ADDITIONAL_PROJECTS = [
             earliest_tag=None,
         ),
         forked_from=ForkInfo(name="dendrite-legacy"),
+        process_updates=True,
+    ),
+    # hearth doesn't implement the Client-Server API (providing the Discord API instead),
+    # but does implement federation.
+    ProjectMetadata(
+        name="hearth",
+        description="Self-hosted Matrix homeserver with Discord-compatible API",
+        author="Greg Hendrickson",
+        maturity=Maturity.Alpha,
+        language="Go",
+        licence="MIT",
+        repository="https://github.com/ghndrx/hearth",
+        room=None,
+        branch="develop",
+        spec_version_finders=[
+            SpecVersionFinder(paths=["backend/internal/matrixfederation/wellknown.go"])
+        ],
+        room_version_finders=None,
+        default_room_version_finders=None,
+        commits=None,
+        forked_from=None,
         process_updates=True,
     ),
     ProjectMetadata(
@@ -1884,7 +1905,7 @@ ADDITIONAL_PROJECTS = [
         forked_from=None,
         process_updates=True,
     ),
-    # nebu doesn't implement federation, but does implement the Client-Server API, so clients can use it.
+    # nebu only implements the Client-Server API with no federation.
     ProjectMetadata(
         name="nebu",
         description="An enterprise-grade, Matrix-compatible chat server — Apache 2.0, no federation, horizontally scalable.",
@@ -2278,8 +2299,8 @@ ADDITIONAL_PROJECTS = [
         forked_from=None,
         process_updates=True,
     ),
-    # Note that RocketChat homeserver doesn't implement the Client-Server API, thus
-    # it doesn't declare itself compatible with any particular versions.
+    # RocketChat homeserver doesn't implement the Client-Server API, thus it doesn't declare itself
+    # compatible with any particular versions.
     ProjectMetadata(
         name="RocketChat-homeserver",
         description="A Matrix Federation homeserver implementation for server-to-server communication.",
