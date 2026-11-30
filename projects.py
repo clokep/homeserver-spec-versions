@@ -772,6 +772,11 @@ ADDITIONAL_PROJECTS = [
                 pattern=r"def default.+: true",
                 parser=lambda s: {"10"},
             ),
+            PatternFinder(
+                paths=["lib/bromal/rooms/versions/version9.ex"],
+                pattern=r"def default.+: true",
+                parser=lambda s: {"9"},
+            ),
         ],
         commits=None,
         forked_from=None,
@@ -2774,8 +2779,14 @@ ADDITIONAL_PROJECTS = [
         room=None,
         branch="master",
         spec_version_finders=[SpecVersionFinder(paths=["client/handlers_auth.go"])],
-        room_version_finders=[PatternFinder(paths=["client/handlers_auth.go"], pattern=r'"(\d+)"')],
-        default_room_version_finders=[PatternFinder(paths=["client/handlers_auth.go"], pattern=r'Default: +"(\d+)"')],
+        room_version_finders=[
+            PatternFinder(paths=["client/handlers_auth.go"], pattern=r'"(\d+)"')
+        ],
+        default_room_version_finders=[
+            PatternFinder(
+                paths=["client/handlers_auth.go"], pattern=r'Default: +"(\d+)"'
+            )
+        ],
         commits=None,
         forked_from=None,
         process_updates=True,

@@ -450,8 +450,8 @@
                 "v1.11": 851,
                 "v1.9": 1055
             },
-            "last_commit": "050dd2dd3cd34a6b820a54eceaaf34342bf344f6",
-            "last_commit_date": "2026-11-25T13:59:41+00:00",
+            "last_commit": "a179374b544413316940d7a75cd7c533f4690fc5",
+            "last_commit_date": "2026-11-27T15:09:54+00:00",
             "maturity": "beta",
             "merged_back": false,
             "project_data_hash": "2328ec9a290275a92cee5a193c194827",
@@ -748,8 +748,8 @@
                 "v1.9": 1060
             },
             "lag_all_by_tag": {},
-            "last_commit": "e125d11cc58ac8fe911aadc8b3b54add6fdc00ae",
-            "last_commit_date": "2026-11-23T22:45:16+01:00",
+            "last_commit": "a164cef493c3564f5814c0f27247a55424eaa899",
+            "last_commit_date": "2026-11-28T21:43:01+01:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "1ecf9f3841bc6a5a694e1631c1a09842",
@@ -1797,6 +1797,14 @@
                     [
                         "9dbc613b49279fe0914fd3b79687512fc8ed7f5f",
                         "2024-12-19T21:45:54+02:00",
+                        "5628ffa855a874eef3152c027640335e4880729a",
+                        "2026-11-27T00:37:56-05:00"
+                    ]
+                ],
+                "9": [
+                    [
+                        "5628ffa855a874eef3152c027640335e4880729a",
+                        "2026-11-27T00:37:56-05:00",
                         null,
                         null
                     ]
@@ -1810,6 +1818,8 @@
             "lag_after_commit_by_commit": {
                 "v1.10": 31,
                 "v1.12": 1,
+                "v1.17": 343,
+                "v1.19": 141,
                 "v1.9": 145
             },
             "lag_after_commit_by_tag": {},
@@ -1819,6 +1829,8 @@
                 "v1.1": 861,
                 "v1.10": 31,
                 "v1.12": 1,
+                "v1.17": 343,
+                "v1.19": 141,
                 "v1.2": 776,
                 "v1.3": 629,
                 "v1.4": 566,
@@ -1829,11 +1841,11 @@
                 "v1.9": 145
             },
             "lag_all_by_tag": {},
-            "last_commit": "cdb2388eebefd8d3c40e65c3c0e0b02e7bce6de6",
-            "last_commit_date": "2026-11-23T16:56:39+02:00",
+            "last_commit": "bebbf228484878122b348df786a6811a5e5919f9",
+            "last_commit_date": "2026-11-30T08:33:20-05:00",
             "maturity": "alpha",
             "merged_back": false,
-            "project_data_hash": "ec53387049fd49f8afa24cd76738dfa3",
+            "project_data_hash": "4afbaab747a5bc9312dba84d92b7ab86",
             "room_version_dates_by_commit": {
                 "1": [
                     [
@@ -1869,6 +1881,14 @@
                     [
                         "099e01ee4ccd7d24bd524dbd8b0fad861480234d",
                         "2026-08-24T16:37:41+03:00",
+                        null,
+                        null
+                    ]
+                ],
+                "9": [
+                    [
+                        "5628ffa855a874eef3152c027640335e4880729a",
+                        "2026-11-27T00:37:56-05:00",
                         null,
                         null
                     ]
@@ -1908,6 +1928,22 @@
                     [
                         "10676a350c312276c9c41f42ffe44c08b1a85aef",
                         "2024-10-09T21:46:31+03:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.17": [
+                    [
+                        "064d3abf33c305e07eb71df5a96c607f31688a6d",
+                        "2026-11-27T00:36:57-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.19": [
+                    [
+                        "064d3abf33c305e07eb71df5a96c607f31688a6d",
+                        "2026-11-27T00:36:57-05:00",
                         null,
                         null
                     ]
@@ -4854,10 +4890,11 @@
                 "v1.3": 991,
                 "v1.4": 929,
                 "v1.5": 885,
+                "v1.6": 1382,
                 "v1.8": 701
             },
-            "last_commit": "9761fe7b2d96ef815d9a6a5c1acd42f555f8251a",
-            "last_commit_date": "2026-11-24T13:52:11+00:00",
+            "last_commit": "bd270a3fee498a345c8e7f1ecd3e08f2fb64689f",
+            "last_commit_date": "2026-11-30T16:12:36+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": "3101d40c5891cdb39fbf8bfc033855f5",
@@ -5408,6 +5445,14 @@
                     [
                         "v0.5.0-rc.5",
                         "2025-04-20T23:07:20+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.6": [
+                    [
+                        "v26.11.0-rc.1",
+                        "2026-11-27T18:45:44+00:00",
                         null,
                         null
                     ]
@@ -7253,8 +7298,8 @@
             "lag_after_release_by_tag": {},
             "lag_all_by_commit": {},
             "lag_all_by_tag": {},
-            "last_commit": "ee867ed277186f16c7bbe2981f96d0fdedef0e33",
-            "last_commit_date": "2026-11-25T00:45:05+01:00",
+            "last_commit": "8dabd0932ac06e05cd0af3190d8777209e065d7d",
+            "last_commit_date": "2026-11-29T11:01:02+01:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "40a9ce957ee9f36cb467a8a884e62676",
@@ -9142,7 +9187,7 @@
             "lag_all_by_commit": {},
             "lag_all_by_tag": {},
             "last_commit": null,
-            "last_commit_date": "2026-11-25T15:33:07.228315+00:00",
+            "last_commit_date": "2026-11-30T16:55:12.264514+00:00",
             "maturity": "beta",
             "merged_back": false,
             "project_data_hash": null,
@@ -10011,8 +10056,8 @@
                 "v1.8": 1182,
                 "v1.9": 1084
             },
-            "last_commit": "5ce3743c51657ceea11afbc6547dd8f8094f7283",
-            "last_commit_date": "2026-11-25T08:09:48+01:00",
+            "last_commit": "88c7c0ccdfed5d7bbe5ddc24218fa1f35e7086fb",
+            "last_commit_date": "2026-11-30T14:29:56+01:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "b21634de2ce79309a3456d375d74405e",
@@ -13712,8 +13757,8 @@
             "lag_all_by_tag": {
                 "v1.16": 259
             },
-            "last_commit": "5996f42a929f59fbc751a10013e0913cc6db8fa1",
-            "last_commit_date": "2026-11-24T12:01:44+00:00",
+            "last_commit": "bd4bda91c83d475b28963188935d41a7a8f97532",
+            "last_commit_date": "2026-11-30T12:11:06+00:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "ec49bcca0c19d7177c40c15fd7befd5d",
@@ -14327,8 +14372,8 @@
                 "v1.9": 1039
             },
             "lag_all_by_tag": {},
-            "last_commit": "21f5c00560350d46386f30f96ca9c3e45066ccf8",
-            "last_commit_date": "2026-11-24T16:42:35+01:00",
+            "last_commit": "f8f6fa87f51c27353b4a0bc1302cf4db92baaca0",
+            "last_commit_date": "2026-11-25T19:29:05+01:00",
             "maturity": "unstarted",
             "merged_back": false,
             "project_data_hash": "0568ab1812a01af1339c6a68507e8ba8",
@@ -15495,7 +15540,7 @@
             "lag_all_by_commit": {},
             "lag_all_by_tag": {},
             "last_commit": null,
-            "last_commit_date": "2026-11-25T15:33:07.228361+00:00",
+            "last_commit_date": "2026-11-30T16:55:12.264557+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": null,
@@ -17099,8 +17144,8 @@
                 "v1.1": 1762,
                 "v1.3": 1495
             },
-            "last_commit": "29b39598c8743d66d536f70f1aec7e1df4fa3d97",
-            "last_commit_date": "2026-11-24T22:26:34+00:00",
+            "last_commit": "e8277bb53f6fdd7d33330027a578ba37500d7044",
+            "last_commit_date": "2026-11-26T09:27:56+00:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "cbe17ca43b51bd172ee1243e170b76eb",
@@ -17662,7 +17707,7 @@
             "lag_all_by_commit": {},
             "lag_all_by_tag": {},
             "last_commit": null,
-            "last_commit_date": "2026-11-25T15:33:07.228406+00:00",
+            "last_commit_date": "2026-11-30T16:55:12.264593+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": null,
@@ -17822,8 +17867,8 @@
                 "v1.8": 138,
                 "v1.9": 40
             },
-            "last_commit": "9720d3d765e8a798934ce3c036da78d3c57a48bd",
-            "last_commit_date": "2026-11-24T19:39:57+00:00",
+            "last_commit": "ac96bfc742aedb147045e3fde87647720c6dc77d",
+            "last_commit_date": "2026-11-30T11:39:38+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": "b0554ed73410fecc14a89b3c197eb9da",
@@ -19666,8 +19711,8 @@
                 "v1.8": 104,
                 "v1.9": 5
             },
-            "last_commit": "6db9657dabc58c504fee548f1d9c8e65e8fc9b7d",
-            "last_commit_date": "2026-11-12T17:12:45+00:00",
+            "last_commit": "b95b67d15f0b0a3018a64a2315cec399c72deb91",
+            "last_commit_date": "2026-11-30T14:00:29+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": "ce8b9a9c574806802c2cc52b0d23ac89",
@@ -21036,7 +21081,7 @@
                 "v1.9": 376
             },
             "last_commit": null,
-            "last_commit_date": "2026-11-24T00:00:00+00:00",
+            "last_commit_date": "2026-11-26T00:00:00+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": null,
@@ -21952,8 +21997,8 @@
                 "v1.8": 1017,
                 "v1.9": 919
             },
-            "last_commit": "0c2ff3441f8c658a74705c93161d4dcb2d8b0c77",
-            "last_commit_date": "2026-11-25T02:41:54+00:00",
+            "last_commit": "3b4c77d35cdfe1dfe4afa22b047943980f6e0a44",
+            "last_commit_date": "2026-11-29T20:44:34+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": "fa9afbb345329943df567cdf67ad52ec",
@@ -23571,8 +23616,8 @@
                 "v1.8": 969,
                 "v1.9": 871
             },
-            "last_commit": "d1077d6837f28ac096104d1c02da6f147b106a0d",
-            "last_commit_date": "2026-11-25T15:01:52+00:00",
+            "last_commit": "a971f95d7907bd8a9ece97e6d80025271eece529",
+            "last_commit_date": "2026-11-29T19:10:02+00:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "e74a044d4652beba474cfb45b6deec81",
@@ -26059,8 +26104,8 @@
                 "v1.8": 1157,
                 "v1.9": 1059
             },
-            "last_commit": "9a5568d7f08c48b74a9eb8fa0b0e9743f091f69d",
-            "last_commit_date": "2026-11-24T16:13:03+00:00",
+            "last_commit": "995946dec7501ddde02fd9885a35821aa07f4a47",
+            "last_commit_date": "2026-11-30T14:07:54+00:00",
             "maturity": "beta",
             "merged_back": false,
             "project_data_hash": "99ab088544c74ec8c57f978be0842836",
