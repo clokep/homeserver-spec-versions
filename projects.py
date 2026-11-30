@@ -735,6 +735,39 @@ ADDITIONAL_PROJECTS = [
         process_updates=True,
     ),
     ProjectMetadata(
+        name="briij",
+        description="Textrp: Synapse Matrix homeserver written in Python/Twisted + Rust with XRPL/Xahau Integrations",
+        author="Xurge Digital Lab LLC",
+        maturity=Maturity.Alpha,
+        language="Python",
+        licence="AGPL-3.0",
+        repository="https://github.com/xurgedigitallab/textrp-briij",
+        room=None,
+        branch="develop",
+        # These are equivalent to SynapseFinder with a different base path.
+        spec_version_finders=[
+            SpecVersionFinder(paths=["textrp_briij/rest/client/versions.py"])
+        ],
+        room_version_finders=[
+            PatternFinder(
+                paths=["textrp_briij/api/room_versions.py"],
+                pattern=r"RoomVersions.V(\d+)",
+            ),
+        ],
+        default_room_version_finders=[
+            PatternFinder(
+                paths=["textrp_briij/config/server.py"],
+                pattern=r'DEFAULT_ROOM_VERSION = "(\d+)',
+            ),
+        ],
+        commits=CommitInfo(
+            earliest_commit="943e0c140004116f81f2075f410183c0f2705c0b",
+            earliest_tag=None,
+        ),
+        forked_from=ForkInfo(name="synapse"),
+        process_updates=True,
+    ),
+    ProjectMetadata(
         name="bromal",
         description="A lightweight opensource messaging server, that uses the Matrix protocol",
         author="Igorj Gorjaĉev",
