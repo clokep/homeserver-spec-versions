@@ -2651,6 +2651,29 @@ ADDITIONAL_PROJECTS = [
         process_updates=True,
     ),
     ProjectMetadata(
+        name="syngo",
+        description="Matrix.org homeserver",
+        author="",
+        maturity=Maturity.Alpha,
+        language="Go",
+        licence="AGPL-3.0",
+        repository="https://github.com/aisa-it/syngo",
+        room=None,
+        branch="main",
+        spec_version_finders=[SpecVersionFinder(paths=["internal/core/core.go"])],
+        room_version_finders=[
+            PatternFinder(paths=["internal/api/handlers.go"], pattern=r'"(\d+)"')
+        ],
+        default_room_version_finders=[
+            PatternFinder(
+                paths=["internal/api/handlers.go"], pattern=r'"default": +"(\d+)"'
+            )
+        ],
+        commits=None,
+        forked_from=None,
+        process_updates=True,
+    ),
+    ProjectMetadata(
         name="thurim",
         description="A Matrix homeserver implementation written in Elixir that has just begun",
         author="Serra Allgood",
