@@ -6043,6 +6043,130 @@
                 ]
             }
         },
+        "daodst": {
+            "default_room_version_dates_by_commit": {
+                "6": [
+                    [
+                        "5987a538b5d89785a1e40b73478db92f065a0d44",
+                        "2023-03-31T17:43:11+08:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
+            "default_room_version_dates_by_tag": {},
+            "forked_date": "2022-08-09T11:15:58+02:00",
+            "forked_from": "dendrite-legacy",
+            "initial_commit_date": "2022-10-10T14:23:15+08:00",
+            "initial_release_date": null,
+            "lag_after_commit_by_commit": {},
+            "lag_after_commit_by_tag": {},
+            "lag_after_release_by_commit": {},
+            "lag_after_release_by_tag": {},
+            "lag_all_by_commit": {
+                "r0.0.1": 2778,
+                "r0.1.0": 2659,
+                "r0.2.0": 2593,
+                "r0.3.0": 2092,
+                "r0.4.0": 1815,
+                "r0.5.0": 1531,
+                "r0.6.1": 1180,
+                "v1.1": 649,
+                "v1.2": 564
+            },
+            "lag_all_by_tag": {},
+            "last_commit": "2154053700bbb7f9d858c641f4b2f6991ab41c4b",
+            "last_commit_date": "2024-10-25T11:02:32+08:00",
+            "maturity": "alpha",
+            "merged_back": false,
+            "project_data_hash": "bebe319f9b2082e34dbc9e422d6d3596",
+            "room_version_dates_by_commit": {
+                "6": [
+                    [
+                        "5987a538b5d89785a1e40b73478db92f065a0d44",
+                        "2023-03-31T17:43:11+08:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
+            "room_version_dates_by_tag": {},
+            "spec_version_dates_by_commit": {
+                "r0.0.1": [
+                    [
+                        "f7d111b3e2c6fd88b8ad96ee22bd7a2c2783aef8",
+                        "2023-08-21T10:59:35+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.1.0": [
+                    [
+                        "f7d111b3e2c6fd88b8ad96ee22bd7a2c2783aef8",
+                        "2023-08-21T10:59:35+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.2.0": [
+                    [
+                        "f7d111b3e2c6fd88b8ad96ee22bd7a2c2783aef8",
+                        "2023-08-21T10:59:35+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.3.0": [
+                    [
+                        "f7d111b3e2c6fd88b8ad96ee22bd7a2c2783aef8",
+                        "2023-08-21T10:59:35+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.4.0": [
+                    [
+                        "f7d111b3e2c6fd88b8ad96ee22bd7a2c2783aef8",
+                        "2023-08-21T10:59:35+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.5.0": [
+                    [
+                        "f7d111b3e2c6fd88b8ad96ee22bd7a2c2783aef8",
+                        "2023-08-21T10:59:35+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.6.1": [
+                    [
+                        "f7d111b3e2c6fd88b8ad96ee22bd7a2c2783aef8",
+                        "2023-08-21T10:59:35+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.1": [
+                    [
+                        "f7d111b3e2c6fd88b8ad96ee22bd7a2c2783aef8",
+                        "2023-08-21T10:59:35+08:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.2": [
+                    [
+                        "f7d111b3e2c6fd88b8ad96ee22bd7a2c2783aef8",
+                        "2023-08-21T10:59:35+08:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
+            "spec_version_dates_by_tag": {}
+        },
         "dendrite": {
             "default_room_version_dates_by_commit": {
                 "10": [

@@ -970,6 +970,29 @@ ADDITIONAL_PROJECTS = [
         process_updates=True,
     ),
     ProjectMetadata(
+        name="daodst",
+        description="Decentralized Secret Telegram",
+        author="",
+        maturity=Maturity.Alpha,
+        language="Go",
+        licence="Apache-2.0",
+        repository="https://github.com/daodst/chat",
+        room=None,
+        branch="main",
+        spec_version_finders=DendriteFinders.spec_version_finders,
+        room_version_finders=DendriteFinders.room_version_finders,
+        default_room_version_finders=DendriteFinders.default_room_version_finders,
+        commits=None,
+        # Forked from upstream commit 240ae257deb74b7be8a17500b77d5e1bca56e8f5 as far as I can tell.
+        forked_from=ForkInfo(
+            name="dendrite-legacy",
+            date=datetime(
+                2022, 8, 9, 11, 15, 58, tzinfo=timezone(offset=timedelta(hours=2))
+            ),
+        ),
+        process_updates=True,
+    ),
+    ProjectMetadata(
         name="dendrite-legacy",
         description="Dendrite is a second-generation Matrix homeserver written in Go!",
         author="Matrix.org team",
