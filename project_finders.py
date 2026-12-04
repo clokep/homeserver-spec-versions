@@ -238,3 +238,28 @@ class SynapseFinders(SynapseLegacyFinders):
             pattern=r"ROOM_VERSION_V(\d+)|const V(\d+): RoomVersion",
         ),
     ]
+
+
+class MaelstromFinders(Finders):
+    """Base finders for Maelstrom-based projects."""
+
+    spec_version_finders = [  # noqa: RUF012
+        SpecVersionFinder(
+            paths=[
+                "src/server/handlers/admin.rs",
+                "crates/maelstrom-api/src/handlers/versions.rs",
+            ]
+        ),
+    ]
+    room_version_finders = [  # noqa: RUF012
+        PatternFinder(
+            paths=["crates/maelstrom-api/src/handlers/capabilities.rs"],
+            pattern=r'"(\d+)"',
+        )
+    ]
+    default_room_version_finders = [  # noqa: RUF012
+        PatternFinder(
+            paths=["crates/maelstrom-api/src/handlers/capabilities.rs"],
+            pattern=r'"default": "(\d+)"',
+        )
+    ]

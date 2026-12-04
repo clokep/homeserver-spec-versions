@@ -17,6 +17,7 @@ from project_finders import (
     ContinuwuityFinders,
     DendriteFinders,
     Finders,
+    MaelstromFinders,
     SynapseFinders,
     SynapseLegacyFinders,
     TuwunelFinders,
@@ -258,26 +259,9 @@ ADDITIONAL_METADATA = {
     ),
     "maelstrom": AdditionalMetadata(
         branch="master",
-        spec_version_finders=[
-            SpecVersionFinder(
-                paths=[
-                    "src/server/handlers/admin.rs",
-                    "crates/maelstrom-api/src/handlers/versions.rs",
-                ]
-            ),
-        ],
-        room_version_finders=[
-            PatternFinder(
-                paths=["crates/maelstrom-api/src/handlers/capabilities.rs"],
-                pattern=r'"(\d+)"',
-            )
-        ],
-        default_room_version_finders=[
-            PatternFinder(
-                paths=["crates/maelstrom-api/src/handlers/capabilities.rs"],
-                pattern=r'"default": "(\d+)"',
-            )
-        ],
+        spec_version_finders=MaelstromFinders.spec_version_finders,
+        room_version_finders=MaelstromFinders.room_version_finders,
+        default_room_version_finders=MaelstromFinders.default_room_version_finders,
         commits=None,
         forked_from=None,
         process_updates=True,
@@ -1669,16 +1653,9 @@ ADDITIONAL_PROJECTS = [
         repository="https://github.com/AlexanderMaxRanabel/m-lstrom-old",
         room=None,
         branch="master",
-        spec_version_finders=[
-            SpecVersionFinder(
-                paths=[
-                    "src/server/handlers/admin.rs",
-                    "crates/maelstrom-api/src/handlers/versions.rs",
-                ]
-            ),
-        ],
-        room_version_finders=None,
-        default_room_version_finders=None,
+        spec_version_finders=MaelstromFinders.spec_version_finders,
+        room_version_finders=MaelstromFinders.room_version_finders,
+        default_room_version_finders=MaelstromFinders.default_room_version_finders,
         commits=CommitInfo(earliest_commit="7554e295522a1008a40b8067d2ea5d042776c08e"),
         forked_from=ForkInfo(name="maelstrom"),
         process_updates=False,
@@ -1693,16 +1670,9 @@ ADDITIONAL_PROJECTS = [
         repository="https://github.com/AlexanderMaxRanabel/m-lstrom",
         room=None,
         branch="master",
-        spec_version_finders=[
-            SpecVersionFinder(
-                paths=[
-                    "src/server/handlers/admin.rs",
-                    "crates/maelstrom-api/src/handlers/versions.rs",
-                ]
-            ),
-        ],
-        room_version_finders=None,
-        default_room_version_finders=None,
+        spec_version_finders=MaelstromFinders.spec_version_finders,
+        room_version_finders=MaelstromFinders.room_version_finders,
+        default_room_version_finders=MaelstromFinders.default_room_version_finders,
         commits=CommitInfo(earliest_commit="3a41e4cada2ee934f5035d3e9a9fbfb476162713"),
         forked_from=ForkInfo(name="maelstrom"),
         process_updates=True,

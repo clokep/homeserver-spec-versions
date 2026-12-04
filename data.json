@@ -11212,7 +11212,16 @@
             "spec_version_dates_by_tag": {}
         },
         "m-lstrom": {
-            "default_room_version_dates_by_commit": {},
+            "default_room_version_dates_by_commit": {
+                "11": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
             "default_room_version_dates_by_tag": {},
             "forked_date": "2026-04-13T23:01:44+02:00",
             "forked_from": "maelstrom",
@@ -11250,8 +11259,113 @@
             "last_commit_date": "2026-10-21T17:52:05+00:00",
             "maturity": "obsolete",
             "merged_back": false,
-            "project_data_hash": "64a2b8dfe888056ab376eb9387ef4fed",
-            "room_version_dates_by_commit": {},
+            "project_data_hash": "269f6777c33b24695982f16946c6716f",
+            "room_version_dates_by_commit": {
+                "1": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "10": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "11": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "12": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "13": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "2": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "3": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "4": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "5": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "6": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "7": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "8": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "9": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
             "room_version_dates_by_tag": {},
             "spec_version_dates_by_commit": {
                 "v1.1": [
@@ -11428,7 +11542,7 @@
             "last_commit_date": "2023-03-28T21:33:17+03:00",
             "maturity": "obsolete",
             "merged_back": false,
-            "project_data_hash": "fd5feaf22e617c96de9f7a9283ba5cae",
+            "project_data_hash": "3d7286869b582e74e83c9ee32e488ba3",
             "room_version_dates_by_commit": {},
             "room_version_dates_by_tag": {},
             "spec_version_dates_by_commit": {
