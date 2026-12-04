@@ -30,7 +30,7 @@ class Repository[CommitType, TagType](metaclass=abc.ABCMeta):
         self.working_dir = str(repo_dir)
 
     @classmethod
-    def create(self, url: str, fetch: bool):
+    def create(self, url: str, fetch: bool) -> Repository:
         org, name = url.rsplit("/", maxsplit=2)[-2:]
         return GitRepository(f"{org}/{name}".lower(), url, fetch)
 

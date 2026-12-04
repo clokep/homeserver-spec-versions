@@ -1,5 +1,6 @@
 import re
 from datetime import datetime
+from os import PathLike
 
 from finders import PatternFinder, parse_matches
 from repository import GitRepository
@@ -12,6 +13,7 @@ def get_spec_dates() -> tuple[
     spec_repo = GitRepository.create(
         "https://github.com/matrix-org/matrix-spec.git", fetch=True
     )
+    assert isinstance(spec_repo, GitRepository)
 
     # Map of version -> commit date.
     spec_versions = {
@@ -25,7 +27,7 @@ def get_spec_dates() -> tuple[
 
     # Map of room version -> commit date.
     room_versions = {}
-    ROOM_VERSION_PATHS = [
+    ROOM_VERSION_PATHS: list[str | PathLike[str]] = [
         "specification/rooms/",
         "content/rooms/",
         ":(exclude)content/rooms/fragments",
@@ -40,6 +42,7 @@ def get_spec_dates() -> tuple[
         #     if d.change_type == "A" and ROOM_VERSION_FILE_PATTERN.match(d.b_path)
         # ]
         for diff in commit.parents[0].diff(commit, paths=ROOM_VERSION_PATHS):
+            assert diff.b_path is not None
             match = ROOM_VERSION_FILE_PATTERN.match(diff.b_path)
             if diff.change_type == "A" and match:
                 room_version = match[1]
