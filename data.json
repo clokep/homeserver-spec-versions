@@ -11444,7 +11444,16 @@
             "spec_version_dates_by_tag": {}
         },
         "maelstrom": {
-            "default_room_version_dates_by_commit": {},
+            "default_room_version_dates_by_commit": {
+                "11": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
             "default_room_version_dates_by_tag": {},
             "forked_date": null,
             "forked_from": null,
@@ -11500,8 +11509,113 @@
             "last_commit_date": "2026-04-14T09:00:00+02:00",
             "maturity": "obsolete",
             "merged_back": false,
-            "project_data_hash": "61155b0e78a5362e3d1024e3dbaf1b62",
-            "room_version_dates_by_commit": {},
+            "project_data_hash": "de0012b50a388fa6e61edebb36dbc3ce",
+            "room_version_dates_by_commit": {
+                "1": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "10": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "11": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "12": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "13": [
+                    [
+                        "3a41e4cada2ee934f5035d3e9a9fbfb476162713",
+                        "2026-04-14T09:00:00+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "2": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "3": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "4": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "5": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "6": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "7": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "8": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ],
+                "9": [
+                    [
+                        "74a68d2a6c6b458b2683dcb656b431ca486ad92e",
+                        "2026-04-08T20:55:55+02:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
             "room_version_dates_by_tag": {},
             "spec_version_dates_by_commit": {
                 "r0.5.0": [

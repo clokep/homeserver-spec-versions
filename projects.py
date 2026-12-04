@@ -267,8 +267,18 @@ ADDITIONAL_METADATA = {
                 ]
             ),
         ],
-        room_version_finders=None,
-        default_room_version_finders=None,
+        room_version_finders=[
+            PatternFinder(
+                paths=["crates/maelstrom-api/src/handlers/capabilities.rs"],
+                pattern=r'"(\d+)"',
+            )
+        ],
+        default_room_version_finders=[
+            PatternFinder(
+                paths=["crates/maelstrom-api/src/handlers/capabilities.rs"],
+                pattern=r'"default": "(\d+)"',
+            )
+        ],
         commits=None,
         forked_from=None,
         process_updates=True,
