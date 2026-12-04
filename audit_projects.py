@@ -1,10 +1,10 @@
 import json
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 
 from data import Maturity
 from projects import load_projects
 
-TWO_YEARS_AGO = datetime.now(timezone.utc) - timedelta(weeks=52 * 2)
+TWO_YEARS_AGO = datetime.now(UTC) - timedelta(weeks=52 * 2)
 
 
 def find_missing_finder_projects():

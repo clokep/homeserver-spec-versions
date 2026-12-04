@@ -1,6 +1,6 @@
 import dataclasses
 import re
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from itertools import pairwise
 from urllib.request import urlopen
 
@@ -20,7 +20,7 @@ DEFAULT_ROOM_VERSION_PATTERN = re.compile(r'default room version to "?(\d+)"?')
 
 # See https://element.io/blog/synapse-pro-slashes-costs-for-running-nation-scale-matrix-deployments/
 # <meta property="article:published_time" content="2024-12-10T08:27:21.000Z">
-initial_release_date = datetime(2024, 12, 10, 8, 27, 21, tzinfo=timezone.utc)
+initial_release_date = datetime(2024, 12, 10, 8, 27, 21, tzinfo=UTC)
 
 # The early release notes are not good, but the initial version was likely based on Synapse v1.121.0
 # which was released on 2024-12-11. This already supported spec versions up to v1.11 and room versions

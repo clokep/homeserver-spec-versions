@@ -1,13 +1,12 @@
 import hashlib
 import inspect
 import os.path
+import tomllib
 from collections.abc import Callable, Iterator
 from dataclasses import asdict, dataclass
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta, timezone
 from urllib.request import urlopen
 from zoneinfo import ZoneInfo
-
-import tomllib
 
 from data import ManualProjectData, Maturity
 from finders import PatternFinder, SpecVersionFinder, SubModuleFinder, SubRepoFinder
@@ -465,7 +464,7 @@ ADDITIONAL_PROJECTS = [
         commits=None,
         # Looks like anoncat forked from tuwunel commit 8ed90a27d6f49c93a9713a46e071fb03042fa308.
         forked_from=ForkInfo(
-            name="tuwunel", date=datetime(2026, 10, 25, 4, 54, 34, tzinfo=timezone.utc)
+            name="tuwunel", date=datetime(2026, 10, 25, 4, 54, 34, tzinfo=UTC)
         ),
         process_updates=True,
     ),
@@ -2972,7 +2971,7 @@ MANUAL_PROJECTS = {
         merged_back=False,
         forked_from=None,
         # It is being actively developed.
-        last_commit_date=datetime.now(tz=timezone.utc),
+        last_commit_date=datetime.now(tz=UTC),
         spec_version_dates_by_commit={},
         spec_version_dates_by_tag={},
         room_version_dates_by_commit={},
@@ -2988,12 +2987,12 @@ MANUAL_PROJECTS = {
     "reddit": lambda: ManualProjectData(
         initial_release_date=None,
         # Earliest known reference: https://macaw.social/@wongmjane/109529583352532543
-        initial_commit_date=datetime(2022, 12, 17, 14, 53, 28, tzinfo=timezone.utc),
-        forked_date=datetime(2022, 12, 17, 14, 53, 28, tzinfo=timezone.utc),
+        initial_commit_date=datetime(2022, 12, 17, 14, 53, 28, tzinfo=UTC),
+        forked_date=datetime(2022, 12, 17, 14, 53, 28, tzinfo=UTC),
         merged_back=False,
         forked_from="dendrite-legacy",
         # It is being actively developed.
-        last_commit_date=datetime.now(tz=timezone.utc),
+        last_commit_date=datetime.now(tz=UTC),
         spec_version_dates_by_commit={},
         spec_version_dates_by_tag={},
         room_version_dates_by_commit={},
@@ -3005,12 +3004,12 @@ MANUAL_PROJECTS = {
     "StashCat": lambda: ManualProjectData(
         initial_release_date=None,
         # Earliest known reference: https://element.io/blog/element-sponsors-public-sector-track-at-the-matrix-conference/
-        initial_commit_date=datetime(2024, 8, 6, 9, 1, 58, tzinfo=timezone.utc),
+        initial_commit_date=datetime(2024, 8, 6, 9, 1, 58, tzinfo=UTC),
         forked_date=None,
         merged_back=False,
         forked_from=None,
         # It is being actively developed.
-        last_commit_date=datetime.now(tz=timezone.utc),
+        last_commit_date=datetime.now(tz=UTC),
         spec_version_dates_by_commit={},
         spec_version_dates_by_tag={},
         room_version_dates_by_commit={},

@@ -1,4 +1,4 @@
-target-version = "py310"
+target-version = "py315"
 
 [lint]
 # Also enable flake8-builtins and isort.

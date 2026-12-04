@@ -5,7 +5,7 @@ from collections.abc import Iterable, Iterator
 from datetime import datetime, timedelta, timezone
 from functools import cmp_to_key
 from pathlib import Path
-from typing import ClassVar, Generic, TypeVar
+from typing import ClassVar, TypeVar
 from urllib.parse import urlparse
 
 from git import Commit, Repo, TagReference
@@ -18,7 +18,7 @@ CommitType = TypeVar("CommitType")
 TagType = TypeVar("TagType")
 
 
-class Repository(Generic[CommitType, TagType], metaclass=abc.ABCMeta):
+class Repository[CommitType, TagType](metaclass=abc.ABCMeta):
     def __init__(self, name: str, remote: str) -> None:
         """
         Given a project name and the remote git URL, return a tuple of file path and git repo.
