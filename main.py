@@ -196,7 +196,7 @@ def get_project_dates(
     4. Calculate the lag and set of supported versions.
 
     """
-    repo = Repository.create(project.repository)
+    repo = Repository.create(project.repository, project.process_updates)
 
     last_commit = repo.get_latest_commit(project).hexsha
     project_data_hash = project.get_project_hash()
@@ -429,26 +429,20 @@ def main(projects: set[str], force: bool) -> None:
 
         print(f"Starting {project.name}")
 
-        if not project.process_updates:
-            # Some projects no longer have a repository setup, use the old version.
-            print("Repository unavailable, skipping.")
+        prev_project_dates = result["homeserver_versions"].get(project.name.lower())
+        # If force is true, disregard a previous project hash.
+        if prev_project_dates and not force:
+            prev_last_commit = prev_project_dates.get("last_commit")
+            prev_project_data_hash = prev_project_dates.get("project_data_hash")
         else:
-            prev_project_dates = result["homeserver_versions"].get(project.name.lower())
-            # If force is true, disregard a previous project hash.
-            if prev_project_dates and not force:
-                prev_last_commit = prev_project_dates.get("last_commit")
-                prev_project_data_hash = prev_project_dates.get("project_data_hash")
-            else:
-                prev_last_commit = None
-                prev_project_data_hash = None
+            prev_last_commit = None
+            prev_project_data_hash = None
 
-            project_dates = get_project_dates(
-                project, spec_versions, prev_last_commit, prev_project_data_hash
-            )
-            if project_dates is not None:
-                result["homeserver_versions"][project.name.lower()] = asdict(
-                    project_dates
-                )
+        project_dates = get_project_dates(
+            project, spec_versions, prev_last_commit, prev_project_data_hash
+        )
+        if project_dates is not None:
+            result["homeserver_versions"][project.name.lower()] = asdict(project_dates)
 
         print()
 

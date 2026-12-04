@@ -19,7 +19,7 @@ TagType = TypeVar("TagType")
 
 
 class Repository[CommitType, TagType](metaclass=abc.ABCMeta):
-    def __init__(self, name: str, remote: str) -> None:
+    def __init__(self, name: str, remote: str, fetch: bool) -> None:
         """
         Given a project name and the remote git URL, return a tuple of file path and git repo.
 
@@ -30,9 +30,9 @@ class Repository[CommitType, TagType](metaclass=abc.ABCMeta):
         self.working_dir = str(repo_dir)
 
     @classmethod
-    def create(self, url: str):
+    def create(self, url: str, fetch: bool):
         org, name = url.rsplit("/", maxsplit=2)[-2:]
-        return GitRepository(f"{org}/{name}".lower(), url)
+        return GitRepository(f"{org}/{name}".lower(), url, fetch)
 
     @abc.abstractmethod
     def checkout(self, commit: str | CommitType) -> None:
@@ -182,15 +182,18 @@ class Repository[CommitType, TagType](metaclass=abc.ABCMeta):
 
 
 class GitRepository(Repository[Commit, TagReference]):
-    def __init__(self, name: str, remote: str) -> None:
+    def __init__(self, name: str, remote: str, fetch: bool) -> None:
         """
         Given a project name and the remote git URL, return a tuple of file path and git repo.
 
         This will either clone the project (if it doesn't exist) or fetch from the
         remote to update the repository.
         """
-        super().__init__(name, remote)
+        super().__init__(name, remote, fetch)
         if not os.path.isdir(self.working_dir):
+            if not fetch:
+                raise ValueError(f"Cannot clone dead repo: {name}")
+
             self._repo = Repo.clone_from(remote, self.working_dir)
 
             # Fetch again if the additional refspec is added.
@@ -199,7 +202,8 @@ class GitRepository(Repository[Commit, TagReference]):
         else:
             self._repo = Repo(self.working_dir)
             self._check_refspecs()
-            self._fetch()
+            if fetch:
+                self._fetch()
 
     def _fetch(self) -> None:
         """Fetch new commits & tags."""
@@ -301,7 +305,7 @@ class GitRepository(Repository[Commit, TagReference]):
             return {}
 
         # Get or create sub-repository
-        sub_repo = Repository.create(finder.repository)
+        sub_repo = Repository.create(finder.repository, fetch=True)
 
         # Extract sub-repo commit for each main commit
         main_to_subrepo: dict[str, str] = {}
