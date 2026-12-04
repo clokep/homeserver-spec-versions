@@ -2662,9 +2662,29 @@ ADDITIONAL_PROJECTS = [
         repository="https://github.com/serra-allgood/thurim",
         room="#thurim:matrix.org",
         branch="main",
-        spec_version_finders=None,
-        room_version_finders=None,
-        default_room_version_finders=None,
+        spec_version_finders=[
+            SpecVersionFinder(
+                paths=[
+                    "apps/thurim_client_api/lib/thurim_client_api/controllers/version_controller.ex"
+                ]
+            )
+        ],
+        room_version_finders=[
+            PatternFinder(
+                paths=[
+                    "apps/thurim_client_api/lib/thurim_client_api/controllers/capability_controller.ex"
+                ],
+                pattern=r'"(\d+)"',
+            )
+        ],
+        default_room_version_finders=[
+            PatternFinder(
+                paths=[
+                    "apps/thurim_client_api/lib/thurim_client_api/controllers/capability_controller.ex"
+                ],
+                pattern=r'"default" => "(\d+)"',
+            )
+        ],
         commits=None,
         forked_from=None,
         process_updates=True,

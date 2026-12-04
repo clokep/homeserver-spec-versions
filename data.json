@@ -22878,7 +22878,16 @@
             }
         },
         "thurim": {
-            "default_room_version_dates_by_commit": {},
+            "default_room_version_dates_by_commit": {
+                "12": [
+                    [
+                        "2dd141c37cbe62b0109491950af1f4620227a711",
+                        "2026-06-19T05:02:05-04:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
             "default_room_version_dates_by_tag": {},
             "forked_date": null,
             "forked_from": null,
@@ -22888,16 +22897,36 @@
             "lag_after_commit_by_tag": {},
             "lag_after_release_by_commit": {},
             "lag_after_release_by_tag": {},
-            "lag_all_by_commit": {},
+            "lag_all_by_commit": {
+                "v1.18": 84
+            },
             "lag_all_by_tag": {},
             "last_commit": "95e80ff829451278bbbb55a2253fcd1bb120e8f4",
             "last_commit_date": "2026-07-03T06:05:14-04:00",
             "maturity": "alpha",
             "merged_back": false,
-            "project_data_hash": "b378d09ccf443aaf119090ebf140815a",
-            "room_version_dates_by_commit": {},
+            "project_data_hash": "84c99df7e677474a7d8d1172675339c0",
+            "room_version_dates_by_commit": {
+                "12": [
+                    [
+                        "2dd141c37cbe62b0109491950af1f4620227a711",
+                        "2026-06-19T05:02:05-04:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
             "room_version_dates_by_tag": {},
-            "spec_version_dates_by_commit": {},
+            "spec_version_dates_by_commit": {
+                "v1.18": [
+                    [
+                        "2dd141c37cbe62b0109491950af1f4620227a711",
+                        "2026-06-19T05:02:05-04:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
             "spec_version_dates_by_tag": {}
         },
         "thurim-old": {
