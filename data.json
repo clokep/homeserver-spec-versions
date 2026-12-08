@@ -60,8 +60,8 @@
                 "v1.9": 1065
             },
             "lag_all_by_tag": {},
-            "last_commit": "21180aebd60eb46366e60d169898e8ca6060bcdd",
-            "last_commit_date": "2026-11-20T21:58:38-05:00",
+            "last_commit": "202e0e20186d62f97dd1be7b136ecd42d14408b7",
+            "last_commit_date": "2026-12-07T07:06:29-05:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "334c6e762842485b708e27ea9b65f1d3",
@@ -450,8 +450,8 @@
                 "v1.11": 851,
                 "v1.9": 1055
             },
-            "last_commit": "de856cfd6a4ff637723f4d1daa2166229278b66a",
-            "last_commit_date": "2026-12-04T15:36:35+01:00",
+            "last_commit": "7beebce05fda5060fbdbd6d69eb97d4997c09cc9",
+            "last_commit_date": "2026-12-08T12:53:06+00:00",
             "maturity": "beta",
             "merged_back": false,
             "project_data_hash": "2328ec9a290275a92cee5a193c194827",
@@ -748,8 +748,8 @@
                 "v1.9": 1060
             },
             "lag_all_by_tag": {},
-            "last_commit": "26d39c9d1b0229e7c3bb3990f0bc7e9efe1ea2fc",
-            "last_commit_date": "2026-12-04T16:13:31+01:00",
+            "last_commit": "bb7e48ae789445e8a1dfeeb01cca8bb32d0833bf",
+            "last_commit_date": "2026-12-08T14:09:12+01:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "1ecf9f3841bc6a5a694e1631c1a09842",
@@ -3536,8 +3536,11 @@
                 "v1.4": 569,
                 "v1.5": 525
             },
-            "last_commit_date": "2025-04-08T23:38:54-04:00",
+            "last_commit": "ffd7d61bc285b4159b4186ec5952aea695bc7eb2",
+            "last_commit_date": "2026-05-29T09:47:00-04:00",
             "maturity": "obsolete",
+            "merged_back": false,
+            "project_data_hash": "24b22b668ded3dc4748e1900f9da0b56",
             "room_version_dates_by_commit": {
                 "1": [
                     [
@@ -5204,8 +5207,8 @@
                 "v1.6": 1382,
                 "v1.8": 701
             },
-            "last_commit": "2f356eaa912bf3c3304463725174492cadfacf45",
-            "last_commit_date": "2026-12-04T00:34:49+00:00",
+            "last_commit": "8d1e8416f9a479b96e445a4e69ccf06947a13072",
+            "last_commit_date": "2026-12-08T05:03:16+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": "3101d40c5891cdb39fbf8bfc033855f5",
@@ -6611,8 +6614,8 @@
                 "v1.9": 1056
             },
             "lag_all_by_tag": {},
-            "last_commit": "b285152b1dc2349ab2fbe2e619eb697e9245a4a9",
-            "last_commit_date": "2026-12-03T22:01:35-05:00",
+            "last_commit": "f6597e534635b584ddb184405378c488a7c60c80",
+            "last_commit_date": "2026-12-04T12:40:03-05:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "afd8b3cb6d58f46ce4d268f587e134e6",
@@ -7456,7 +7459,7 @@
             "last_commit_date": "2026-09-21T18:32:16+05:30",
             "maturity": "alpha",
             "merged_back": false,
-            "project_data_hash": "0ab19ae09990d55a9dc2bd000ac6b3af",
+            "project_data_hash": "c63258e57d93f4805c3d68c127572dfb",
             "room_version_dates_by_commit": {
                 "1": [
                     [
@@ -8898,7 +8901,7 @@
             "last_commit_date": "2026-03-04T11:22:03-08:00",
             "maturity": "alpha",
             "merged_back": false,
-            "project_data_hash": "b05df0d9a42e21706961ed134b597617",
+            "project_data_hash": "d327068adea4d57dfd4273290b20af70",
             "room_version_dates_by_commit": {
                 "10": [
                     [
@@ -9827,7 +9830,7 @@
             "lag_all_by_commit": {},
             "lag_all_by_tag": {},
             "last_commit": null,
-            "last_commit_date": "2026-12-04T16:06:10.621969+00:00",
+            "last_commit_date": "2026-12-08T13:34:54.036737+00:00",
             "maturity": "beta",
             "merged_back": false,
             "project_data_hash": null,
@@ -10003,8 +10006,8 @@
                 "v1.8": 1151,
                 "v1.9": 1053
             },
-            "last_commit": "b57e6bc1d31fc1582972b427137243bdc692a54d",
-            "last_commit_date": "2026-11-14T09:49:27+01:00",
+            "last_commit": "5bbc703ed107bd6beb8ab3f7432c16f686232ee4",
+            "last_commit_date": "2026-12-05T23:39:33+01:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "b584eb5daec1dec23b3aa302cf1b3974",
@@ -10696,8 +10699,8 @@
                 "v1.8": 1182,
                 "v1.9": 1084
             },
-            "last_commit": "972335ccc365f8078741b10baabbf525c2ca4484",
-            "last_commit_date": "2026-12-04T16:27:04+01:00",
+            "last_commit": "16067df3a6268b5fc1758e80497c8e4f25374c1a",
+            "last_commit_date": "2026-12-07T13:55:47+01:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "b21634de2ce79309a3456d375d74405e",
@@ -13552,8 +13555,8 @@
             "lag_all_by_tag": {
                 "r0.6.1": 1497
             },
-            "last_commit": "3c9fb7beb82f64cbfb39bc1604edab3c78733ddd",
-            "last_commit_date": "2026-11-16T07:56:15+01:00",
+            "last_commit": "88298ea8efc868d815e4453f5fe987690555b7cb",
+            "last_commit_date": "2026-12-04T23:48:51+01:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "51c53d4aa13cb2b6bd88ada0e631837e",
@@ -15105,11 +15108,11 @@
                 "v1.8": 97
             },
             "lag_all_by_tag": {},
-            "last_commit": "39cb480f707f02c39d32ae3601cb9b4153afb126",
-            "last_commit_date": "2026-02-14T15:28:26+01:00",
+            "last_commit": "ad0e166b860a612674c30b1d884c4d9022aa4823",
+            "last_commit_date": "2026-07-21T16:35:17+02:00",
             "maturity": "alpha",
             "merged_back": false,
-            "project_data_hash": "7624da12543ee06aed08f7d397121969",
+            "project_data_hash": "3c1ebe2d7cf99ed635c7f60590ab6f57",
             "room_version_dates_by_commit": {
                 "11": [
                     [
@@ -16216,8 +16219,8 @@
                 "v1.9": 127
             },
             "lag_all_by_tag": {},
-            "last_commit": "01d7cc87de0f2a637ad64d1285c624b0edc1c398",
-            "last_commit_date": "2026-11-08T14:56:34-08:00",
+            "last_commit": "db32067a330e4c67b0c78690f17120746c50a595",
+            "last_commit_date": "2026-12-06T11:30:34-08:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "a9160fe4df048abb1e356346982ba91b",
@@ -16408,7 +16411,7 @@
             "lag_all_by_commit": {},
             "lag_all_by_tag": {},
             "last_commit": null,
-            "last_commit_date": "2026-12-04T16:06:10.622015+00:00",
+            "last_commit_date": "2026-12-08T13:34:54.036775+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": null,
@@ -18012,8 +18015,8 @@
                 "v1.1": 1762,
                 "v1.3": 1495
             },
-            "last_commit": "a3fd58a51e69f94ad6dce0683d4c9ec8b76a840c",
-            "last_commit_date": "2026-12-04T15:00:16+00:00",
+            "last_commit": "0acefe856e3e1d45038fcf6345c97bd8affb37d7",
+            "last_commit_date": "2026-12-07T15:26:10-05:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "cbe17ca43b51bd172ee1243e170b76eb",
@@ -18256,12 +18259,53 @@
                     [
                         "a862e7f8fd149f735c901e516d54038e5b35c9e3",
                         "2026-05-18T21:09:23+01:00",
+                        "5ed830b3b4c74c89d876cc07756c5d98a100cbed",
+                        "2026-07-16T12:33:13-05:00"
+                    ]
+                ],
+                "11": [
+                    [
+                        "5ed830b3b4c74c89d876cc07756c5d98a100cbed",
+                        "2026-07-16T12:33:13-05:00",
+                        "7530874a1250d6ad975b39582a784c594d29a505",
+                        "2026-09-17T18:32:51+00:00"
+                    ]
+                ],
+                "12": [
+                    [
+                        "7530874a1250d6ad975b39582a784c594d29a505",
+                        "2026-09-17T18:32:51+00:00",
                         null,
                         null
                     ]
                 ]
             },
-            "default_room_version_dates_by_tag": {},
+            "default_room_version_dates_by_tag": {
+                "10": [
+                    [
+                        "v1.155.0rc1",
+                        "2026-06-09T17:00:25+01:00",
+                        "v1.158.0rc1",
+                        "2026-07-30T11:22:57-05:00"
+                    ]
+                ],
+                "11": [
+                    [
+                        "v1.158.0rc1",
+                        "2026-07-30T11:22:57-05:00",
+                        "v1.162.0rc1",
+                        "2026-09-22T17:39:00-05:00"
+                    ]
+                ],
+                "12": [
+                    [
+                        "v1.162.0rc1",
+                        "2026-09-22T17:39:00-05:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
             "forked_date": "2026-05-15T11:43:12+01:00",
             "forked_from": "synapse",
             "initial_commit_date": "2026-05-18T21:09:23+01:00",
@@ -18283,6 +18327,11 @@
                 "v1.10": 787,
                 "v1.11": 697,
                 "v1.12": 588,
+                "v1.13": 648,
+                "v1.14": 550,
+                "v1.15": 460,
+                "v1.16": 386,
+                "v1.17": 294,
                 "v1.2": 1566,
                 "v1.3": 1384,
                 "v1.4": 1322,
@@ -18292,12 +18341,36 @@
                 "v1.8": 999,
                 "v1.9": 901
             },
-            "lag_all_by_tag": {},
-            "last_commit": "fc3701749e2bedd9c03a0c858520be36086fafb6",
-            "last_commit_date": "2026-06-11T13:01:52+01:00",
+            "lag_all_by_tag": {
+                "r0.0.1": 3823,
+                "r0.1.0": 3704,
+                "r0.2.0": 3638,
+                "r0.3.0": 3137,
+                "r0.4.0": 2859,
+                "r0.5.0": 2575,
+                "r0.6.0": 2426,
+                "r0.6.1": 2225,
+                "v1.1": 1694,
+                "v1.10": 829,
+                "v1.11": 739,
+                "v1.12": 630,
+                "v1.13": 656,
+                "v1.14": 557,
+                "v1.15": 466,
+                "v1.2": 1608,
+                "v1.3": 1427,
+                "v1.4": 1365,
+                "v1.5": 1321,
+                "v1.6": 1232,
+                "v1.7": 1131,
+                "v1.8": 1042,
+                "v1.9": 943
+            },
+            "last_commit": "cd762f03f029ab9000c575e11b0801fd334d5fa3",
+            "last_commit_date": "2026-10-28T18:42:28+00:00",
             "maturity": "beta",
             "merged_back": false,
-            "project_data_hash": "4f26b13fa247f5d5e148bbb622c3d7ed",
+            "project_data_hash": "d4a00fa2e07b3731f19bfcf25464020f",
             "room_version_dates_by_commit": {
                 "1": [
                     [
@@ -18396,7 +18469,104 @@
                     ]
                 ]
             },
-            "room_version_dates_by_tag": {},
+            "room_version_dates_by_tag": {
+                "1": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "10": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "11": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "12": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "2": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "3": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "4": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "5": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "6": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "7": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "8": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "9": [
+                    [
+                        "v1.154.0rc1",
+                        "2026-05-27T14:28:02+01:00",
+                        null,
+                        null
+                    ]
+                ]
+            },
             "spec_version_dates_by_commit": {
                 "r0.0.1": [
                     [
@@ -18494,6 +18664,46 @@
                         null
                     ]
                 ],
+                "v1.13": [
+                    [
+                        "0ea6b31f7cfa905cad0226f7209dad5b47818218",
+                        "2026-09-29T12:08:40+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.14": [
+                    [
+                        "0ea6b31f7cfa905cad0226f7209dad5b47818218",
+                        "2026-09-29T12:08:40+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.15": [
+                    [
+                        "b3b5f3b61d04af61881f774995a62b1e6052b5bf",
+                        "2026-09-30T16:17:12+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.16": [
+                    [
+                        "43c6f7770d7d66ca61fa9342d00400d5f04d2000",
+                        "2026-10-08T11:53:38-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.17": [
+                    [
+                        "ff1b6570b0820450e3194c90da810bf083e6c8b3",
+                        "2026-10-08T15:28:50-05:00",
+                        null,
+                        null
+                    ]
+                ],
                 "v1.2": [
                     [
                         "a862e7f8fd149f735c901e516d54038e5b35c9e3",
@@ -18559,7 +18769,192 @@
                     ]
                 ]
             },
-            "spec_version_dates_by_tag": {}
+            "spec_version_dates_by_tag": {
+                "r0.0.1": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.1.0": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.2.0": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.3.0": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.4.0": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.5.0": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.6.0": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "r0.6.1": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.1": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.10": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.11": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.12": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.13": [
+                    [
+                        "v1.163.0rc1",
+                        "2026-10-06T11:24:31-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.14": [
+                    [
+                        "v1.163.0rc1",
+                        "2026-10-06T11:24:31-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.15": [
+                    [
+                        "v1.163.0rc1",
+                        "2026-10-06T11:24:31-05:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.2": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.3": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.4": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.5": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.6": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.7": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.8": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ],
+                "v1.9": [
+                    [
+                        "v1.156.0rc1",
+                        "2026-06-30T16:44:19+01:00",
+                        null,
+                        null
+                    ]
+                ]
+            }
         },
         "stashcat": {
             "default_room_version_dates_by_commit": {},
@@ -18575,7 +18970,7 @@
             "lag_all_by_commit": {},
             "lag_all_by_tag": {},
             "last_commit": null,
-            "last_commit_date": "2026-12-04T16:06:10.622049+00:00",
+            "last_commit_date": "2026-12-08T13:34:54.036808+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": null,
@@ -18735,8 +19130,8 @@
                 "v1.8": 138,
                 "v1.9": 40
             },
-            "last_commit": "770d7a04bc4920debf3ff84aa1cc4972d5a0e610",
-            "last_commit_date": "2026-12-03T12:05:01+00:00",
+            "last_commit": "6dfa4826da1d14072a683c037abf024e9fd7e114",
+            "last_commit_date": "2026-12-07T14:07:54+01:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": "b0554ed73410fecc14a89b3c197eb9da",
@@ -20579,8 +20974,8 @@
                 "v1.8": 104,
                 "v1.9": 5
             },
-            "last_commit": "b95b67d15f0b0a3018a64a2315cec399c72deb91",
-            "last_commit_date": "2026-11-30T14:00:29+00:00",
+            "last_commit": "8aa75cd6c02e6d689769106ca2785a2ee81ce465",
+            "last_commit_date": "2026-12-07T17:13:19+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": "ce8b9a9c574806802c2cc52b0d23ac89",
@@ -21949,7 +22344,7 @@
                 "v1.9": 376
             },
             "last_commit": null,
-            "last_commit_date": "2026-12-02T00:00:00+00:00",
+            "last_commit_date": "2026-12-07T00:00:00+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": null,
@@ -23000,8 +23395,8 @@
                 "v1.8": 1188,
                 "v1.9": 1089
             },
-            "last_commit": "906f60054a92ad05694fb3cc98fa94d23268750c",
-            "last_commit_date": "2026-12-04T12:55:09+03:00",
+            "last_commit": "5e4a85b075c76257e5ea804cf5dffa19429967d0",
+            "last_commit_date": "2026-12-08T08:35:35+00:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "e60856d40e602b701002532e07177f2d",
@@ -23696,7 +24091,7 @@
             "last_commit_date": "2024-04-06T09:39:50-04:00",
             "maturity": "alpha",
             "merged_back": false,
-            "project_data_hash": "a207c46678a40011e582cad0fbe09a41",
+            "project_data_hash": "e33ec4e521fe1dd98979c968d9507bb9",
             "room_version_dates_by_commit": {
                 "9": [
                     [
@@ -24036,8 +24431,8 @@
                 "v1.8": 1017,
                 "v1.9": 919
             },
-            "last_commit": "179347d49cfe98c38018e22b5420904dce931d0a",
-            "last_commit_date": "2026-12-04T13:53:07+00:00",
+            "last_commit": "0b33c5acd4871df1da1398350501224c1d1be51b",
+            "last_commit_date": "2026-12-08T11:00:14+00:00",
             "maturity": "stable",
             "merged_back": false,
             "project_data_hash": "fa9afbb345329943df567cdf67ad52ec",
@@ -25659,8 +26054,8 @@
                 "v1.8": 969,
                 "v1.9": 871
             },
-            "last_commit": "803c84f698c6be38504a5e0baff84cd56ce566cb",
-            "last_commit_date": "2026-11-30T20:06:19+00:00",
+            "last_commit": "e0b251ce12ce3c642dd9fea6fa02cbad605e255a",
+            "last_commit_date": "2026-12-07T21:05:40+01:00",
             "maturity": "alpha",
             "merged_back": false,
             "project_data_hash": "e74a044d4652beba474cfb45b6deec81",
@@ -26297,7 +26692,7 @@
             "last_commit_date": "2026-03-23T18:28:24-05:00",
             "maturity": "alpha",
             "merged_back": false,
-            "project_data_hash": "690e27f957d7e0bad808bd5228e05c9f",
+            "project_data_hash": "bfff6cc5af6c956413c363864c5ba21a",
             "room_version_dates_by_commit": {
                 "1": [
                     [
@@ -27177,8 +27572,8 @@
                 "v1.9": 1006
             },
             "lag_all_by_tag": {},
-            "last_commit": "08e92d3e57111279d053cd841d7c22cbae246f4c",
-            "last_commit_date": "2026-12-01T13:20:21+08:00",
+            "last_commit": "7a7a6a52838ca38f0f6a9faa80ffc165ff8b5c12",
+            "last_commit_date": "2026-12-08T21:17:26+08:00",
             "maturity": "beta",
             "merged_back": false,
             "project_data_hash": "47cef1f0e88d7ef725c32348d0b9ecca",
@@ -28155,8 +28550,8 @@
                 "v1.8": 1157,
                 "v1.9": 1059
             },
-            "last_commit": "53c8b08095dc9c19f0209f705c25e7a2219da261",
-            "last_commit_date": "2026-12-04T10:25:49+00:00",
+            "last_commit": "c386d067395a712cc3555d17264ee6e6178ccde3",
+            "last_commit_date": "2026-12-07T10:17:45+00:00",
             "maturity": "beta",
             "merged_back": false,
             "project_data_hash": "99ab088544c74ec8c57f978be0842836",

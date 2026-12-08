@@ -2086,7 +2086,7 @@ ADDITIONAL_PROJECTS = [
         ],
         commits=None,
         forked_from=None,
-        process_updates=False,  # TODO Cloning is returning a 500.
+        process_updates=True,
     ),
     ProjectMetadata(
         name="peykon",
