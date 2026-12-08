@@ -2630,6 +2630,27 @@ ADDITIONAL_PROJECTS = [
         process_updates=True,
     ),
     ProjectMetadata(
+        name="synaxis",
+        description="A fork of Synapse with multi-domain support and other useful features.",
+        author="Haven",
+        maturity=Maturity.Beta,
+        language="Python",
+        licence="AGPL-3.0",
+        repository="https://github.com/Haven-Organization/synaxis",
+        room=None,
+        branch="main",
+        spec_version_finders=SynapseFinders.spec_version_finders,
+        room_version_finders=SynapseFinders.room_version_finders,
+        default_room_version_finders=SynapseFinders.default_room_version_finders,
+        # The project was initialized in an empty repo (ec25ed44e56233f9d7b065b2156b81679ea8f541),
+        # then merged in upstream synapse. The merge commit is given below.
+        commits=CommitInfo(
+            earliest_commit="a1a953950680795a71b02d24b2eba65c89ecde1e",
+        ),
+        forked_from=ForkInfo("synapse"),
+        process_updates=True,
+    ),
+    ProjectMetadata(
         name="syngo",
         description="Matrix.org homeserver",
         author="",
