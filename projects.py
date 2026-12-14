@@ -582,7 +582,7 @@ ADDITIONAL_PROJECTS = [
         language="Rust",
         licence="Apache-2.0",
         repository="https://github.com/Oele/asaroton",
-        room=None,
+        room="#asaroton:cluephone.org",
         branch="main",
         spec_version_finders=[
             SpecVersionFinder(
@@ -1167,6 +1167,29 @@ ADDITIONAL_PROJECTS = [
         ],
         room_version_finders=None,
         default_room_version_finders=None,
+        commits=None,
+        forked_from=None,
+        process_updates=True,
+    ),
+    ProjectMetadata(
+        name="flow",
+        description="Matrix enhanced homeserver and client with extra features and an integrated Discord mirror.",
+        author="Wixonic",
+        maturity=Maturity.Alpha,
+        language="TypeScript",
+        licence="MIT",
+        repository="https://github.com/Wixonic/FLow",
+        room=None,
+        branch="Default",
+        spec_version_finders=[SpecVersionFinder(paths=["src/homeserver/config.ts"])],
+        room_version_finders=[
+            PatternFinder(paths=["src/homeserver/config.ts"], pattern=r'"(\d+)"')
+        ],
+        default_room_version_finders=[
+            PatternFinder(
+                paths=["src/homeserver/config.ts"], pattern=r'defaultVersion: "(\d+)"'
+            )
+        ],
         commits=None,
         forked_from=None,
         process_updates=True,
